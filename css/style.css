@@ -1,0 +1,159 @@
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 0;
+    background:#f2f2f2;
+}
+
+header{
+    background:#111;
+    color:#fff;
+    padding:20px;
+    text-align:center;
+}
+
+nav{
+    background:#c00000;
+    padding:10px;
+    text-align:center;
+}
+
+nav a{
+    color:#fff;
+    margin:10px;
+    text-decoration:none;
+    font-weight:bold;
+}
+
+section{
+    padding:20px;
+}
+
+footer{
+    background:#111;
+    color:#fff;
+    text-align:center;
+    padding:10px;
+}
+
+
+
+
+.links-container{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    height:70vh;
+    gap:40px;
+    flex-wrap:wrap;
+}
+
+.link-card{
+    background:#111;
+    color:#fff;
+    padding:40px;
+    width:250px;
+    text-align:center;
+    border-radius:10px;
+    transition:0.3s;
+    font-size:20px;
+    font-weight:bold;
+}
+
+.link-card:hover{
+    background:#c00000;
+    transform:scale(1.05);
+}
+
+.link-card a{
+    color:white;
+    text-decoration:none;
+}
+
+.listas-container{
+    display:flex;
+    justify-content:center;
+    gap:40px;
+    padding:40px;
+}
+
+.lista-card{
+    background:#111;
+    color:#fff;
+    width:320px;
+    padding:25px;
+    border-radius:10px;
+}
+
+.lista-card h2{
+    text-align:center;
+}
+
+/* ===== TABELA PILOTOS ===== */
+
+.tabela-container{
+    padding:40px;
+    display:flex;
+    justify-content:center;
+}
+
+table{
+    border-collapse:collapse;
+    width:90%;
+    background:#111;
+    color:#fff;
+    font-size:18px;
+}
+
+th{
+    background:#c00000;
+    padding:15px;
+}
+
+td{
+    padding:15px;
+    text-align:center;
+    border-bottom:1px solid #333;
+}
+
+tr:hover{
+    background:#1a1a1a;
+}
+
+.foto-piloto{
+    width:80px;
+    border-radius:50%;
+}
+
+/* ===== CONTATO ===== */
+
+.contato-container{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    gap:40px;
+    height:70vh;
+    flex-wrap:wrap;
+}
+
+.contato-card{
+    background:#111;
+    color:#fff;
+    width:280px;
+    padding:35px;
+    text-align:center;
+    border-radius:10px;
+    transition:0.3s;
+    font-size:20px;
+    font-weight:bold;
+}
+
+.contato-card:hover{
+    background:#c00000;
+    transform:scale(1.05);
+}
+
+.contato-card a{
+    color:white;
+    text-decoration:none;
+}
+
